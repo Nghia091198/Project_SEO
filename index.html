@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Haravan SEO AI SaaS</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#137fec",
+              "background-light": "#f6f7f8",
+              "background-dark": "#101922",
+              "surface-dark": "#161b22", 
+              "border-dark": "#283039",
+              "brand-primary": "#00d1c1",
+              "brand-primary-dark": "#00b8aa",
+              "deep-charcoal": "#0a0c10",
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"],
+              "sans": ["Inter", "sans-serif"]
+            },
+            borderRadius: {
+              "DEFAULT": "0.25rem", 
+              "lg": "0.5rem", 
+              "xl": "0.75rem", 
+              "full": "9999px"
+            },
+          },
+        },
+      }
+    </script>
+    <style>
+      body {
+        font-family: 'Inter', sans-serif;
+      }
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      /* Custom scrollbar for dark theme */
+      ::-webkit-scrollbar {
+        width: 6px;
+        height: 6px;
+      }
+      ::-webkit-scrollbar-track {
+        background: transparent;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #283039;
+        border-radius: 10px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #3d4957;
+      }
+      
+      .modal-backdrop {
+        background-color: rgba(0, 0, 0, 0.85);
+        backdrop-filter: blur(4px);
+      }
+
+      /* Editor Styles - Dark Mode Optimized */
+      .wysiwyg-content {
+        color: #e2e8f0; /* Light text for dark background */
+        font-family: 'Inter', sans-serif;
+        line-height: 1.6;
+        font-size: 15px;
+      }
+      .wysiwyg-content p { margin-bottom: 1rem; }
+      .wysiwyg-content h1 { font-size: 2em; font-weight: 700; margin-top: 1.5em; margin-bottom: 0.5em; color: #ffffff; }
+      .wysiwyg-content h2 { font-size: 1.5em; font-weight: 700; margin-top: 1.5em; margin-bottom: 0.5em; color: #ffffff; }
+      .wysiwyg-content h3 { font-size: 1.25em; font-weight: 600; margin-top: 1.2em; margin-bottom: 0.5em; color: #f1f5f9; }
+      .wysiwyg-content h4 { font-size: 1.1em; font-weight: 600; margin-top: 1.2em; margin-bottom: 0.5em; color: #f1f5f9; }
+      .wysiwyg-content ul { list-style-type: disc; padding-left: 1.5em; margin-bottom: 1rem; color: #cbd5e1; }
+      .wysiwyg-content ol { list-style-type: decimal; padding-left: 1.5em; margin-bottom: 1rem; color: #cbd5e1; }
+      .wysiwyg-content li { margin-bottom: 0.25rem; }
+      .wysiwyg-content a { color: #38bdf8; text-decoration: underline; cursor: pointer; }
+      .wysiwyg-content blockquote { border-left: 4px solid #475569; padding-left: 1rem; margin-left: 0; font-style: italic; color: #94a3b8; }
+      .wysiwyg-content img { max-width: 100%; height: auto; display: block; margin: 1rem 0; border-radius: 4px; }
+      .wysiwyg-content b, .wysiwyg-content strong { font-weight: 700; color: #ffffff; }
+      .wysiwyg-content i, .wysiwyg-content em { font-style: italic; }
+      .wysiwyg-content u { text-decoration: underline; }
+      .wysiwyg-content s, .wysiwyg-content strike { text-decoration: line-through; color: #94a3b8; }
+      
+      /* Table styles in editor */
+      .wysiwyg-content table { border-collapse: collapse; width: 100%; margin-bottom: 1rem; border: 1px solid #334155; }
+      .wysiwyg-content th { background-color: #1e293b; font-weight: 600; text-align: left; padding: 0.75rem; border: 1px solid #334155; color: white; }
+      .wysiwyg-content td { padding: 0.75rem; border: 1px solid #334155; vertical-align: top; }
+
+      /* Diff Styles */
+      .diff-added { background-color: rgba(16, 185, 129, 0.2); color: #6ee7b7; border-bottom: 1px solid rgba(16, 185, 129, 0.4); }
+      .diff-removed { background-color: rgba(239, 68, 68, 0.2); color: #fca5a5; text-decoration: line-through; }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-white h-screen overflow-hidden">
+    <div id="root" class="h-full"></div>
+  <script type="module" src="/src/app/index.tsx"></script>
+</body>
+</html>
